@@ -2,10 +2,13 @@
 
 <div align="center">
 
-<img src="assets/icon.png" alt="EffectCraft Rebound" width="160" />
+<img src="assets/icon.png" alt="EffectCraft Rebound" width="180" />
 
-<h3>Unofficial Landscape-First Android Build</h3>
-<p><em>Motion graphics, VFX, and visual compositing on Android</em></p>
+<br />
+
+**Unofficial Mobile Port for Android**
+
+*Motion graphics, VFX, and visual compositing in your pocket*
 
 <p>
   <a href="https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest">
@@ -25,13 +28,17 @@
   </a>
   <br />
   <a href="https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest">
-    <img src="https://img.shields.io/github/downloads/Artcraftandroid/effectcraft-rebound/latest/total?style=for-the-badge&logo=github&label=LATEST%20DOWNLOADS&color=007ec6" alt="Latest Downloads" />
+    <img src="https://img.shields.io/github/downloads/Artcraftandroid/effectcraft-rebound/latest/total?style=for-the-badge&label=LATEST%20DOWNLOADS&color=007ec6" alt="Latest Downloads" />
   </a>
 </p>
 
 <p>
   <a href="https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest">
     <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20APK-5865F2?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
+  </a>
+  <br />
+  <a href="https://github.com/Artcraftandroid/effectcraft-rebound/issues">
+    <img src="https://img.shields.io/badge/ISSUES-REPORT%20BUG-26A5E4?style=for-the-badge&logo=github&logoColor=white" alt="Report Bug" />
   </a>
 </p>
 
@@ -44,16 +51,15 @@
 * **Landscape-Only Workspace (`sensorLandscape`):** Enforced in both the Android manifest and Activity runtime so panels, timelines, and toolbars never break on accidental rotation.
 * **Native Rust (`egui`) Floating Overlay (`:: | KB | Mouse | DPI`):** Rendered directly on the foreground UI layer above `NativeActivity`—zero Android overlay permissions required, zero watermarks, and zero ads.
 * **Floating Virtual Mouse & Touchpad (`Mouse`):**
-  * Draggable (`:: Virtual Mouse`) and resizable (`◢`) touchpad window so you can still touch the canvas directly, plus a one-tap **`FullPad`** toggle for full-screen trackpad control.
+  * Draggable (`:: Virtual Mouse`) and resizable (`◢`) touchpad window plus a one-tap **`FullPad`** toggle for full-screen trackpad control.
   * Dedicated **`L`**, sticky **`Grab`**, **`R`**, **`M`** (middle-click pan), and **`^` / `v`** wheel buttons.
   * State-tinted vector cursor (white idle, blue left-click/grab, amber right-click, green middle-click) with adjustable speed and size.
 * **6-Row Laptop Keyboard & Compact Bar (`KB`):**
   * Draggable (`:: KB`) and resizable (`◢`) panel with instant **`Laptop` / `Bar`** layout switching.
   * Full 6-row laptop layout (`Esc`, `F1`–`F12`, `Ins`, `Del`, numbers/symbols, full `QWERTY`, `Caps`, `Enter`, wide `Space`, `Home`/`End`/`PgUp`/`PgDn`, arrows) plus a top macro row (`Play`, `Undo`, `Redo`, `Copy`, `Paste`, `Save`, `Split`).
-  * 3-state modifiers (`Ctrl`, `Shift`, `Alt`, `Win`): tap once for **Sticky**, tap twice for **Locked** (blue border), tap again to clear; hold-to-repeat on `Bksp`, `Del`, `Space`, and arrows.
-* **Live DPI & Layout Persistence (`DPI`):** Instant UI scale (`60%`–`135%` with `70%` / `85%` / `100%` / `115%` presets—no restart required), pointer speed, cursor size, panel opacity, automatic layout saving, and one-tap **Reset Panel Positions & Sizes**.
+  * 3-state modifiers (`Ctrl`, `Shift`, `Alt`, `Win`): tap once for **Sticky**, tap twice for **Locked**, tap again to clear; hold-to-repeat on `Bksp`, `Del`, `Space`, and arrows.
+* **Live DPI & Layout Persistence (`DPI`):** Real-time UI scaling (`60%`–`135%`), pointer speed, cursor size, panel opacity, automatic layout saving, and one-tap **Reset Panel Positions & Sizes**.
 * **After Effects `.ffx` Preset Support:** Expanded `.ffx` preset container parsing, expression conversion, and effect parameter fallbacks.
-* **Custom Branding:** Monochrome top-left **`R`** badge on launcher icons and **EffectCraft Rebound** app identity.
 
 ---
 
