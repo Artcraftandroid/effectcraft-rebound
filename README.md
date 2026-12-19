@@ -1,12 +1,41 @@
 # EffectCraft Rebound
 
-![Version](https://img.shields.io/badge/Base-EffectCraft%20v0.26.0-18181b?style=flat-square&labelColor=09090b)
-![ABI](https://img.shields.io/badge/Android-arm64--v8a-18181b?style=flat-square&labelColor=09090b)
-![Orientation](https://img.shields.io/badge/Mode-Landscape%20Only-18181b?style=flat-square&labelColor=09090b)
-![Maintainer](https://img.shields.io/badge/By-DJYTOFC%C2%AE-18181b?style=flat-square&labelColor=09090b)
-[![Download](https://img.shields.io/badge/Download-Latest%20APK-2563eb?style=flat-square&labelColor=09090b)](https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest)
+<div align="center">
 
-**EffectCraft Rebound** is a custom, landscape-locked Android build of [EffectCraft](https://github.com/storytold/effectcraft) (`v0.26.0`), built for mobile motion graphics editing with a native Rust (`egui`) virtual mouse, 6-row laptop keyboard, live DPI scaling, and enhanced After Effects `.ffx` preset support.
+<img src="assets/icon.png" alt="EffectCraft Rebound" width="160" />
+
+<h3>Unofficial Landscape-First Android Build</h3>
+<p><em>Motion graphics, VFX, and visual compositing on Android</em></p>
+
+<p>
+  <a href="https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Artcraftandroid/effectcraft-rebound?style=for-the-badge&logo=android&logoColor=3DDC84&label=RELEASE&color=007ec6" alt="Release" />
+  </a>
+  <br />
+  <img src="https://img.shields.io/badge/PLATFORM-ANDROID%209.0%2B-67b31b?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Platform Android 9.0+" />
+  <br />
+  <img src="https://img.shields.io/badge/PORT%20BY-DJYTOFC%C2%AE-7b1fa2?style=for-the-badge" alt="Port By DJYTOFC®" />
+  <br />
+  <img src="https://img.shields.io/badge/LICENSE-MIT%20%2F%20APACHE--2.0-df7327?style=for-the-badge" alt="License MIT / Apache-2.0" />
+</p>
+
+<p>
+  <a href="https://github.com/Artcraftandroid/effectcraft-rebound/releases">
+    <img src="https://img.shields.io/github/downloads/Artcraftandroid/effectcraft-rebound/total?style=for-the-badge&logo=github&label=TOTAL%20DOWNLOADS&color=4c1" alt="Total Downloads" />
+  </a>
+  <br />
+  <a href="https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest">
+    <img src="https://img.shields.io/github/downloads/Artcraftandroid/effectcraft-rebound/latest/total?style=for-the-badge&logo=github&label=LATEST%20DOWNLOADS&color=007ec6" alt="Latest Downloads" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20APK-5865F2?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
+  </a>
+</p>
+
+</div>
 
 ---
 
