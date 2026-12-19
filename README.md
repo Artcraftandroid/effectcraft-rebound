@@ -4,6 +4,7 @@
 ![ABI](https://img.shields.io/badge/Android-arm64--v8a-18181b?style=flat-square&labelColor=09090b)
 ![Orientation](https://img.shields.io/badge/Mode-Landscape%20Only-18181b?style=flat-square&labelColor=09090b)
 ![Maintainer](https://img.shields.io/badge/By-DJYTOFC%C2%AE-18181b?style=flat-square&labelColor=09090b)
+[![Download](https://img.shields.io/badge/Download-Latest%20APK-2563eb?style=flat-square&labelColor=09090b)](https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest)
 
 **EffectCraft Rebound** is a custom, landscape-locked Android build of [EffectCraft](https://github.com/storytold/effectcraft) (`v0.26.0`), built for mobile motion graphics editing with a native Rust (`egui`) virtual mouse, 6-row laptop keyboard, live DPI scaling, and enhanced After Effects `.ffx` preset support.
 
@@ -44,7 +45,7 @@
 
 ## Installation
 
-1. Open the [**Releases**](../../releases/latest) page and download **`EffectCraft-Rebound-v0.26.0-arm64-v8a.apk`**.
+1. Open the [**Releases**](https://github.com/Artcraftandroid/effectcraft-rebound/releases/latest) page and download **`EffectCraft-Rebound-v0.26.0-arm64-v8a.apk`**.
 2. Enable **Install from unknown sources** for your file manager if prompted.
 3. Install and launch **EffectCraft Rebound** (requires an **ARM64 / `arm64-v8a`** Android device).
 4. Tap **`KB`**, **`Mouse`**, or **`DPI`** in the top-right floating pill to customize your workspace.
